@@ -1,0 +1,8 @@
+nc: 2
+names: ['left_arrow','right_arrow']
+
+
+
+train: C:\Users\HP\Desktop\yolo111\dataset\images\train
+val: C:\Users\HP\Desktop\yolo111\dataset\images\val
+
